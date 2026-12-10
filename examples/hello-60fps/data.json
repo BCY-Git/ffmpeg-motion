@@ -1,0 +1,7 @@
+{
+  "title": "ffmpeg-motion",
+  "subtitle": "Every frame is a pure function of time t.",
+  "accent": "#c8ff4d",
+  "duration": 3,
+  "fps": 60
+}
